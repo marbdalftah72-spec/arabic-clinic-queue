@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>نظام طابور العيادات</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="topbar">
+  <h1>نظام طابور العيادات</h1>
+  <p class="subtitle">إصدار التذاكر · النداء بالأولوية · تقدير الانتظار من بيانات فعلية</p>
+</header>
+
+<main class="layout">
+  <!-- Reception -->
+  <section class="card" aria-labelledby="reception-title">
+    <h2 id="reception-title">الاستقبال</h2>
+    <label for="department">العيادة</label>
+    <select id="department"></select>
+
+    <label for="priority">الأولوية</label>
+    <select id="priority">
+      <option value="normal">عادي</option>
+      <option value="assisted">يحتاج مساعدة</option>
+      <option value="urgent">عاجل</option>
+    </select>
+
+    <button id="issue" class="primary">إصدار تذكرة</button>
+    <div id="ticket-out" class="ticket-out" hidden></div>
+
+    <hr>
+    <label for="counter">الغرفة / المكتب</label>
+    <input id="counter" type="text" value="غرفة ١" maxlength="24">
+    <button id="call-next" class="primary alt">نداء التالي</button>
+    <div id="called-out" class="called-out" hidden></div>
+    <div class="actions" id="ticket-actions" hidden>
+      <button data-action="start">بدء الكشف</button>
+      <button data-action="finish">إنهاء</button>
+      <button data-action="no_show">لم يحضر</button>
+      <button data-action="recall">إعادة للانتظار</button>
+    </div>
+    <p id="error" class="error" role="alert" hidden></p>
+  </section>
+
+  <!-- Waiting-room board -->
+  <section class="card board" aria-labelledby="board-title">
+    <h2 id="board-title">شاشة الانتظار</h2>
+    <div class="board-dept" id="board-dept">—</div>
+    <div class="now-label">يُنادى الآن</div>
+    <div class="now-serving" id="now-serving">—</div>
+    <div class="board-meta">
+      <div><span class="meta-num" id="waiting-count">٠</span><span>في الانتظار</span></div>
+      <div><span class="meta-num" id="avg-service">—</span><span>متوسط الكشف (دقيقة)</span></div>
+    </div>
+    <div class="next-label">التالي في الطابور</div>
+    <div class="next-codes" id="next-codes"></div>
+    <p class="board-note" id="board-note"></p>
+  </section>
+</main>
+
+<footer>واجهة عربية كاملة باتجاه RTL — التقديرات تُحسب من مدد كشف مقاسة، وتُعلَّم عندما تعتمد على قيمة افتراضية.</footer>
+<script src="app.js"></script>
+</body>
+</html>
