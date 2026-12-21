@@ -265,3 +265,12 @@ reverse proxy and add authentication before exposing it on a network.
 ## License
 
 MIT — see [LICENSE](LICENSE).
+
+
+## 🖼️ Project Snapshot
+
+<p align="center"><img src="https://capsule-render.vercel.app/api?type=waving&color=0:11998e,100:38ef7d&height=160&section=header&text=Arabic%20Clinic%20Queue&fontSize=36&fontColor=ffffff&animation=fadeIn" alt="Arabic Clinic Queue cover" width="100%"/></p>
+
+<p align="center"><a href="https://github.com/marbdalftah72-spec/arabic-clinic-queue"><img src="https://github-readme-stats.vercel.app/api/pin/?username=marbdalftah72-spec&repo=arabic-clinic-queue&theme=tokyonight&hide_border=true" alt="Arabic Clinic Queue card"/></a></p>
+
+<p align="center"><a href="https://marbdalftah72-spec.github.io/portfolio/">🌐 Portfolio</a> · <a href="https://github.com/marbdalftah72-spec">GitHub Profile</a></p>
