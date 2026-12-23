@@ -14,7 +14,7 @@ right-to-left waiting-room board.
 من اليمين لليسار.
 
 Built by **Ammar Studio** — AI engineering student, Egypt.
-[LinkedIn](https://www.linkedin.com/in/ammar-abdelfttah-4279b0325/) ·
+[LinkedIn](https://www.linkedin.com/in/ammar-abdelfattah-ai/) ·
 [GitHub](https://github.com/marbdalftah72-spec)
 
 ---
